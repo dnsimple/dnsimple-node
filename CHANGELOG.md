@@ -3,6 +3,13 @@
 This project uses [Semantic Versioning 2.0.0](http://semver.org/), the format is
 based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## Unreleased
+
+### Removed
+
+- Removed the unused `Collaborator` type. The methods that returned it were
+  removed in 10.0.0.
+
 ## 14.0.0 - 2026-09-22
 
 ### Added
