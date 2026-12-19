@@ -7,8 +7,8 @@ based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Removed
 
-- Removed the unused `Collaborator` type. The methods that returned it were
-  removed in 10.0.0.
+- **BREAKING**: Removed the unused `Collaborator` type. The methods that
+  returned it were removed in 10.0.0.
 
 ## 14.0.0 - 2026-09-22
 
