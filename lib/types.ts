@@ -62,18 +62,6 @@ export type Pagination = {
   total_pages: number;
 };
 
-export type Collaborator = {
-  id: number;
-  domain_id: number;
-  domain_name: string;
-  user_id: number;
-  user_email: string;
-  invitation: boolean;
-  created_at: string;
-  updated_at: string;
-  accepted_at: string;
-};
-
 export type DNSSEC = {
   enabled: boolean;
   created_at: string;
